@@ -1365,6 +1365,10 @@
     {
       "date": "2026-12-04",
       "value": 91189300
+    },
+    {
+      "date": "2026-12-07",
+      "value": 88189300
     }
   ],
   "dailyChange": [
@@ -3072,6 +3076,11 @@
       "date": "2026-12-04",
       "value": 0,
       "pct": 0
+    },
+    {
+      "date": "2026-12-07",
+      "value": -3000000,
+      "pct": -3.2899
     }
   ],
   "weeklyChange": [
@@ -4779,6 +4788,11 @@
       "date": "2026-12-04",
       "value": -1000000,
       "pct": -1.0847
+    },
+    {
+      "date": "2026-12-07",
+      "value": -4000000,
+      "pct": -4.3389
     }
   ],
   "monthlyChange": [
@@ -6486,11 +6500,16 @@
       "date": "2026-12-04",
       "value": -5000000,
       "pct": -5.1981
+    },
+    {
+      "date": "2026-12-07",
+      "value": -8000000,
+      "pct": -8.3169
     }
   ],
   "meta": {
     "source": "SSE",
-    "fetchedAt": "2026-12-05T00:40:29.085Z",
+    "fetchedAt": "2026-12-08T05:59:01.719Z",
     "note": "real SSE API data, sliced from raw cache",
     "isMock": false
   }
