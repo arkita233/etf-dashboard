@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:56:16.827Z",
+  "generatedAt": "2026-12-12T09:12:00.988Z",
   "totalEtfs": 60,
   "etfs": [
     {
@@ -7,247 +7,247 @@
       "name": "沪深300ETF华泰柏瑞",
       "dataFile": "510300.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 59447287699.99999
+      "lastDate": "2026-12-11",
+      "latestShares": 59775787699.99999
     },
     {
       "code": "588000",
       "name": "科创50ETF华夏",
       "dataFile": "588000.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 103511668200
+      "lastDate": "2026-12-11",
+      "latestShares": 104336668200
     },
     {
       "code": "510310",
       "name": "沪深300ETF易方达",
       "dataFile": "510310.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 33562544000
+      "lastDate": "2026-12-11",
+      "latestShares": 33569744000
     },
     {
       "code": "510500",
       "name": "中证500ETF南方",
       "dataFile": "510500.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 14390168600.000002
+      "lastDate": "2026-12-11",
+      "latestShares": 14610968600.000002
     },
     {
       "code": "588080",
       "name": "科创50ETF易方达",
       "dataFile": "588080.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 63190628099.99999
+      "lastDate": "2026-12-11",
+      "latestShares": 65104628099.99999
     },
     {
       "code": "512890",
       "name": "红利低波ETF华泰柏瑞",
       "dataFile": "512890.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 23033110800
+      "lastDate": "2026-12-11",
+      "latestShares": 23132110800
     },
     {
       "code": "515450",
       "name": "红利低波50ETF南方",
       "dataFile": "515450.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 14339835000
+      "lastDate": "2026-12-11",
+      "latestShares": 14524335000
     },
     {
       "code": "510880",
       "name": "红利ETF华泰柏瑞",
       "dataFile": "510880.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 5503175699.999999
+      "lastDate": "2026-12-11",
+      "latestShares": 5515675699.999999
     },
     {
       "code": "512800",
       "name": "银行ETF华宝",
       "dataFile": "512800.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 12509079900
+      "lastDate": "2026-12-11",
+      "latestShares": 12645279900
     },
     {
       "code": "515290",
       "name": "银行ETF天弘",
       "dataFile": "515290.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 2404372900
+      "lastDate": "2026-12-11",
+      "latestShares": 2405272900
     },
     {
       "code": "516310",
       "name": "银行ETF易方达",
       "dataFile": "516310.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 1997658500
+      "lastDate": "2026-12-11",
+      "latestShares": 2002758500
     },
     {
       "code": "512880",
       "name": "证券ETF国泰",
       "dataFile": "512880.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 51529291500
+      "lastDate": "2026-12-11",
+      "latestShares": 51582291500
     },
     {
       "code": "512000",
       "name": "券商ETF华宝",
       "dataFile": "512000.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 70467035400
+      "lastDate": "2026-12-11",
+      "latestShares": 70533035400
     },
     {
       "code": "512070",
       "name": "证券保险ETF易方达",
       "dataFile": "512070.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 17873479700
+      "lastDate": "2026-12-11",
+      "latestShares": 17821479700
     },
     {
       "code": "515120",
       "name": "创新药ETF广发",
       "dataFile": "515120.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 15273993600.000002
+      "lastDate": "2026-12-11",
+      "latestShares": 15307993600.000002
     },
     {
       "code": "589720",
       "name": "科创创新药ETF国泰",
       "dataFile": "589720.json",
       "firstDate": "2025-08-01",
-      "lastDate": "2026-12-10",
-      "latestShares": 4912823000
+      "lastDate": "2026-12-11",
+      "latestShares": 4931823000
     },
     {
       "code": "516080",
       "name": "创新药ETF易方达",
       "dataFile": "516080.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 4516554800
+      "lastDate": "2026-12-11",
+      "latestShares": 4518554800
     },
     {
       "code": "512170",
       "name": "医疗ETF华宝",
       "dataFile": "512170.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 66990820500
+      "lastDate": "2026-12-11",
+      "latestShares": 67028820500
     },
     {
       "code": "560260",
       "name": "医疗ETF广发",
       "dataFile": "560260.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 1650664700
+      "lastDate": "2026-12-11",
+      "latestShares": 1649664700
     },
     {
       "code": "562600",
       "name": "医疗器械ETF华夏",
       "dataFile": "562600.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 396937400
+      "lastDate": "2026-12-11",
+      "latestShares": 404937400
     },
     {
       "code": "512690",
       "name": "酒ETF鹏华",
       "dataFile": "512690.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 30257350200
+      "lastDate": "2026-12-11",
+      "latestShares": 30606550200
     },
     {
       "code": "515170",
       "name": "食品饮料ETF华夏",
       "dataFile": "515170.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 7959257900
+      "lastDate": "2026-12-11",
+      "latestShares": 7980257900
     },
     {
       "code": "515650",
       "name": "消费50ETF富国",
       "dataFile": "515650.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 4041184000
+      "lastDate": "2026-12-11",
+      "latestShares": 4177184000
     },
     {
       "code": "588200",
       "name": "科创芯片ETF嘉实",
       "dataFile": "588200.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 45965684300
+      "lastDate": "2026-12-11",
+      "latestShares": 46109684300
     },
     {
       "code": "588170",
       "name": "科创半导体ETF华夏",
       "dataFile": "588170.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 85899447000
+      "lastDate": "2026-12-11",
+      "latestShares": 85521447000
     },
     {
       "code": "512480",
       "name": "半导体ETF国联安",
       "dataFile": "512480.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 20894007200
+      "lastDate": "2026-12-11",
+      "latestShares": 21066007200.000004
     },
     {
       "code": "560780",
       "name": "半导体设备ETF广发",
       "dataFile": "560780.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 12862488000
+      "lastDate": "2026-12-11",
+      "latestShares": 12841488000
     },
     {
       "code": "588710",
       "name": "科创半导体设备ETF华泰柏瑞",
       "dataFile": "588710.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 18588885000
+      "lastDate": "2026-12-11",
+      "latestShares": 18504885000
     },
     {
       "code": "515880",
       "name": "通信ETF国泰",
       "dataFile": "515880.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 58553774000
+      "lastDate": "2026-12-11",
+      "latestShares": 58291774000
     },
     {
       "code": "515050",
       "name": "通信ETF华夏",
       "dataFile": "515050.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 17769205400
+      "lastDate": "2026-12-11",
+      "latestShares": 17615205400
     },
     {
       "code": "563010",
       "name": "电信ETF易方达",
       "dataFile": "563010.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "latestShares": 90189300
     },
     {
@@ -255,87 +255,87 @@
       "name": "软件ETF国泰",
       "dataFile": "515230.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 8000690900
+      "lastDate": "2026-12-11",
+      "latestShares": 8019690900
     },
     {
       "code": "562930",
       "name": "软件ETF易方达",
       "dataFile": "562930.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 1594437000
+      "lastDate": "2026-12-11",
+      "latestShares": 1596437000
     },
     {
       "code": "512660",
       "name": "军工ETF国泰",
       "dataFile": "512660.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 7232080000
+      "lastDate": "2026-12-11",
+      "latestShares": 7248080000
     },
     {
       "code": "512710",
       "name": "军工龙头ETF富国",
       "dataFile": "512710.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 12761658400
+      "lastDate": "2026-12-11",
+      "latestShares": 12798658400
     },
     {
       "code": "512680",
       "name": "军工ETF广发",
       "dataFile": "512680.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 3288930100
+      "lastDate": "2026-12-11",
+      "latestShares": 3290530100
     },
     {
       "code": "562500",
       "name": "机器人ETF华夏",
       "dataFile": "562500.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 18826187300
+      "lastDate": "2026-12-11",
+      "latestShares": 18844187300
     },
     {
       "code": "560770",
       "name": "机器人ETF招商",
       "dataFile": "560770.json",
       "firstDate": "2025-09-01",
-      "lastDate": "2026-12-10",
-      "latestShares": 1663633000
+      "lastDate": "2026-12-11",
+      "latestShares": 1662133000
     },
     {
       "code": "512400",
       "name": "有色金属ETF南方",
       "dataFile": "512400.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 11221539000
+      "lastDate": "2026-12-11",
+      "latestShares": 11210039000
     },
     {
       "code": "517520",
       "name": "黄金股ETF永赢",
       "dataFile": "517520.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 6983904000
+      "lastDate": "2026-12-11",
+      "latestShares": 6988904000
     },
     {
       "code": "516650",
       "name": "有色金属ETF华夏",
       "dataFile": "516650.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 4492464800
+      "lastDate": "2026-12-11",
+      "latestShares": 4464464800
     },
     {
       "code": "515220",
       "name": "煤炭ETF国泰",
       "dataFile": "515220.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "latestShares": 5348676899.999999
     },
     {
@@ -343,15 +343,15 @@
       "name": "石油ETF国泰",
       "dataFile": "561360.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 1015148000
+      "lastDate": "2026-12-11",
+      "latestShares": 1016148000
     },
     {
       "code": "516570",
       "name": "石化ETF易方达",
       "dataFile": "516570.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "latestShares": 919357600
     },
     {
@@ -359,63 +359,63 @@
       "name": "电池ETF招商",
       "dataFile": "561910.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 4128076599.9999995
+      "lastDate": "2026-12-11",
+      "latestShares": 4121076599.9999995
     },
     {
       "code": "515030",
       "name": "新能源车ETF华夏",
       "dataFile": "515030.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 1253384000
+      "lastDate": "2026-12-11",
+      "latestShares": 1250384000
     },
     {
       "code": "561160",
       "name": "电池ETF富国",
       "dataFile": "561160.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 2220835000
+      "lastDate": "2026-12-11",
+      "latestShares": 2217835000
     },
     {
       "code": "561560",
       "name": "电力ETF华泰柏瑞",
       "dataFile": "561560.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 1370124200.0000002
+      "lastDate": "2026-12-11",
+      "latestShares": 1364624200.0000002
     },
     {
       "code": "562550",
       "name": "绿电ETF华夏",
       "dataFile": "562550.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 1137919300
+      "lastDate": "2026-12-11",
+      "latestShares": 1137419300
     },
     {
       "code": "562960",
       "name": "绿色电力ETF易方达",
       "dataFile": "562960.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 973391000
+      "lastDate": "2026-12-11",
+      "latestShares": 972391000
     },
     {
       "code": "513180",
       "name": "恒生科技ETF华夏",
       "dataFile": "513180.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 90031759500
+      "lastDate": "2026-12-11",
+      "latestShares": 90054759500
     },
     {
       "code": "513050",
       "name": "中概互联网ETF易方达",
       "dataFile": "513050.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "latestShares": 40376432700
     },
     {
@@ -423,7 +423,7 @@
       "name": "恒生科技ETF华泰柏瑞",
       "dataFile": "513130.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "latestShares": 61450347000
     },
     {
@@ -431,7 +431,7 @@
       "name": "恒生互联网ETF华夏",
       "dataFile": "513330.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
+      "lastDate": "2026-12-11",
       "latestShares": 89801480000
     },
     {
@@ -439,48 +439,48 @@
       "name": "恒生科技ETF易方达",
       "dataFile": "513010.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 46792307000
+      "lastDate": "2026-12-11",
+      "latestShares": 46795307000
     },
     {
       "code": "511090",
       "name": "30年国债ETF鹏扬",
       "dataFile": "511090.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 381418100
+      "lastDate": "2026-12-11",
+      "latestShares": 370348100
     },
     {
       "code": "511130",
       "name": "30年国债ETF博时",
       "dataFile": "511130.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 249099700
+      "lastDate": "2026-12-11",
+      "latestShares": 243849700
     },
     {
       "code": "518880",
       "name": "黄金ETF华安",
       "dataFile": "518880.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 11324240800
+      "lastDate": "2026-12-11",
+      "latestShares": 11301940800
     },
     {
       "code": "518800",
       "name": "黄金ETF国泰",
       "dataFile": "518800.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 4090479200
+      "lastDate": "2026-12-11",
+      "latestShares": 4087479200
     },
     {
       "code": "518850",
       "name": "黄金ETF华夏",
       "dataFile": "518850.json",
       "firstDate": "2025-07-08",
-      "lastDate": "2026-12-10",
-      "latestShares": 2050578700
+      "lastDate": "2026-12-11",
+      "latestShares": 2050878700
     }
   ]
 }
